@@ -1,0 +1,206 @@
+/* Style général */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fffaf7;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Menu de navigation */
+header {
+    background-color: #fff;
+    border-bottom: 1px solid #e8dfd9;
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+    color: #315746;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li a {
+    color: #333;
+    text-decoration: none;
+}
+
+nav li a:hover {
+    color: #a64e68;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 25px 45px;
+}
+
+/* Présentation */
+.presentation {
+    text-align: center;
+    padding: 42px 10px 30px;
+}
+
+.sous-titre {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #78505b;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 58px;
+    color: #315746;
+    margin: 0;
+}
+
+.presentation p:last-child {
+    max-width: 780px;
+    margin: 12px auto;
+}
+
+/* Images alignées avec Flexbox */
+.photos {
+    display: flex;
+    gap: 16px;
+}
+
+.photos img {
+    width: calc((100% - 48px) / 4);
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.photos img:hover {
+    transform: translateY(-4px);
+}
+
+/* Services */
+.titre-section {
+    font-family: Georgia, serif;
+    color: #315746;
+    text-align: center;
+    font-size: 30px;
+    margin: 38px 0 20px;
+}
+
+.services {
+    display: flex;
+    gap: 20px;
+}
+
+.service {
+    flex: 1;
+    background-color: white;
+    padding: 23px;
+    border-radius: 12px;
+    border: 1px solid #eee3de;
+    box-shadow: 0 3px 12px #0000000a;
+    display: flex;
+    flex-direction: column;
+}
+
+.service h3 {
+    font-size: 19px;
+    margin: 0;
+}
+
+.service h3::before {
+    content: "✓ ";
+    color: #287cba;
+}
+
+.service a {
+    color: #246ba0;
+    margin-top: auto;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.service a:hover {
+    text-decoration: underline;
+}
+
+/* Pied de page */
+footer {
+    background-color: #315746;
+    color: white;
+    text-align: center;
+    padding: 30px 20px 15px;
+}
+
+footer h2 {
+    font-family: Georgia, serif;
+    margin: 0;
+}
+
+footer a {
+    color: white;
+}
+
+.copyright {
+    font-size: 13px;
+    border-top: 1px solid #ffffff40;
+    padding-top: 15px;
+}
+
+/* Adaptation aux téléphones */
+@media (max-width: 700px) {
+    nav {
+        justify-content: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    .photos {
+        flex-wrap: wrap;
+    }
+
+    .photos img {
+        width: calc((100% - 16px) / 2);
+        height: 160px;
+    }
+
+    .services {
+        flex-direction: column;
+    }
+}
